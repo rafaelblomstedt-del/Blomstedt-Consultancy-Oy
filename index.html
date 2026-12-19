@@ -293,10 +293,10 @@ nav .wrap {
 .about-text p:last-child { margin-bottom: 0; }
 
 .callout {
-  background: var(--bg-card);
-  border-left: 3px solid var(--gold);
+  background: rgba(201, 152, 42, 0.06);
+  border: 1px solid rgba(201, 152, 42, 0.18);
   padding: 24px 28px;
-  border-radius: 0 6px 6px 0;
+  border-radius: 6px;
   margin-bottom: 16px;
 }
 .callout p {
@@ -306,7 +306,7 @@ nav .wrap {
   font-style: italic;
   font-weight: 300;
 }
-.callout.silver { border-left-color: var(--silver); }
+.callout.silver { background: rgba(123, 143, 163, 0.06); border-color: rgba(123, 143, 163, 0.18); }
 
 /* ---- Career ---- */
 .career {
@@ -390,15 +390,14 @@ nav .wrap {
   transition: border-color 0.25s;
 }
 .exp-card:hover { border-color: rgba(201, 152, 42, 0.22); }
-.exp-icon {
-  width: 40px;
-  height: 40px;
+.exp-head {
   display: flex;
   align-items: center;
-  justify-content: center;
-  background: var(--gold-glow);
-  border-radius: 8px;
-  margin-bottom: 18px;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+.exp-icon {
+  flex-shrink: 0;
   color: var(--gold);
 }
 .exp-card h3 {
@@ -406,7 +405,7 @@ nav .wrap {
   font-weight: 700;
   font-size: 1.1rem;
   color: var(--white);
-  margin-bottom: 8px;
+  margin: 0;
 }
 .exp-card p {
   font-size: 0.88rem;
@@ -693,31 +692,39 @@ footer {
     <div class="section-title">What I Bring to the Table</div>
     <div class="exp-grid">
       <div class="exp-card">
-        <div class="exp-icon">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+        <div class="exp-head">
+          <div class="exp-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          </div>
+          <h3>Sales Organisation Building</h3>
         </div>
-        <h3>Sales Organisation Building</h3>
         <p>From hiring to pipeline&nbsp;&mdash; I build and lead high-performance sales teams that deliver predictable revenue across complex enterprise markets.</p>
       </div>
       <div class="exp-card">
-        <div class="exp-icon">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+        <div class="exp-head">
+          <div class="exp-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+          </div>
+          <h3>Large Deal Negotiation</h3>
         </div>
-        <h3>Large Deal Negotiation</h3>
         <p>Multi-million euro outsourcing contracts, sole negotiations, offshore delivery&nbsp;&mdash; from first meeting to signature and beyond.</p>
       </div>
       <div class="exp-card">
-        <div class="exp-icon">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+        <div class="exp-head">
+          <div class="exp-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          </div>
+          <h3>Cross-Border Communication</h3>
         </div>
-        <h3>Cross-Border Communication</h3>
         <p>Fluent in Finnish, Swedish, and English. Exceptional communicator who builds trust across cultures, aligns stakeholders, and leads teams from Helsinki to Mumbai.</p>
       </div>
       <div class="exp-card">
-        <div class="exp-icon">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+        <div class="exp-head">
+          <div class="exp-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+          </div>
+          <h3>Revenue Transformation</h3>
         </div>
-        <h3>Revenue Transformation</h3>
         <p>Turn underperforming sales into profit centres. I know how Indian IT delivery works and how to sell offshore services to Nordic enterprises.</p>
       </div>
     </div>
