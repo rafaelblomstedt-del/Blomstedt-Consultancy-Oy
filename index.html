@@ -1,0 +1,775 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rafael Blomstedt — Sales Leadership</title>
+<meta name="description" content="Rafael Blomstedt — Senior Revenue Leader with 30+ years in enterprise B2B IT sales. €70M+ in contracts, 600-person teams, proven results across HP, AT&T, Tieto, and Hexaware. Available for Sales Director, CRO, and senior commercial leadership roles.">
+<meta name="claude:search" content="Personal brand website for Rafael Blomstedt, senior revenue leader and Sales Director with 30+ years in enterprise B2B IT sales. Dark premium design with gold accents, career achievements, and consultancy services for Blomstedt Consultancy Oy, Helsinki.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://www.blomstedt.net">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Rafael Blomstedt — Senior Revenue Leader & Sales Strategist">
+<meta property="og:description" content="30+ years building revenue engines for HP, AT&T, Tieto, and Hexaware. €70M+ in enterprise contracts. Available for Sales Director, CRO, and senior commercial leadership roles.">
+<meta property="og:url" content="https://www.blomstedt.net">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="Blomstedt Consultancy">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Rafael Blomstedt — Senior Revenue Leader">
+<meta name="twitter:description" content="30+ years building revenue engines. €70M+ in enterprise contracts. Available for Sales Director, CRO, and senior commercial leadership roles.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;700;900&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Rafael Blomstedt",
+  "jobTitle": "Senior Revenue Leader & Sales Strategist",
+  "url": "https://www.blomstedt.net",
+  "sameAs": ["https://linkedin.com/in/rafael-blomstedt"],
+  "worksFor": {
+    "@type": "Organization",
+    "name": "Blomstedt Consultancy Oy",
+    "url": "https://www.blomstedt.net"
+  },
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Tehtaankatu 8 B 34",
+    "addressLocality": "Helsinki",
+    "postalCode": "00140",
+    "addressCountry": "FI"
+  },
+  "knowsLanguage": ["fi", "sv", "en", "de"],
+  "alumniOf": [
+    {"@type": "EducationalOrganization", "name": "Helsinki School of Economics"},
+    {"@type": "EducationalOrganization", "name": "Stockholm School of Economics"}
+  ]
+}
+</script>
+<style>
+/* --- Design plan ---
+   Palette: midnight navy + warm gold — premium dark authority
+   Type: Playfair Display (editorial serif, dramatic scale), Outfit (modern geometric sans)
+   Layout: full-bleed dark sections, metric strip, career cards, generous spacing
+   Bold move: oversized serif hero at luxury scale on deep dark ground
+*/
+:root {
+  --bg-deep: #060a14;
+  --bg-section: #0b1120;
+  --bg-card: #111c2e;
+  --gold: #c9982a;
+  --gold-glow: rgba(201, 152, 42, 0.12);
+  --gold-line: rgba(201, 152, 42, 0.08);
+  --silver: #7b8fa3;
+  --text: #bec8d6;
+  --text-bright: #e4e9f0;
+  --white: #ffffff;
+  --font-display: 'Playfair Display', Georgia, 'Times New Roman', serif;
+  --font-body: 'Outfit', 'Segoe UI', system-ui, sans-serif;
+  color-scheme: dark;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { font-size: 16px; scroll-behavior: smooth; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+body {
+  font-family: var(--font-body);
+  color: var(--text);
+  background: var(--bg-deep);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+.wrap {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding-left: 24px;
+  padding-right: 24px;
+}
+@media (min-width: 768px) {
+  .wrap { padding-left: 48px; padding-right: 48px; }
+}
+
+/* ---- Nav ---- */
+nav {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(6, 10, 20, 0.88);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-bottom: 1px solid var(--gold-line);
+  padding: 14px 0;
+}
+nav .wrap {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.nav-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+}
+.nav-brand:focus-visible { outline: 2px solid var(--gold); outline-offset: 4px; }
+.nav-logo { flex-shrink: 0; }
+.nav-name {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1rem;
+  color: var(--white);
+  letter-spacing: 0.1em;
+}
+.nav-links {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  list-style: none;
+}
+.nav-links a {
+  color: var(--silver);
+  text-decoration: none;
+  font-size: 0.85rem;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+.nav-links a:hover { color: var(--gold); }
+.nav-links a:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+
+.btn {
+  display: inline-block;
+  background: var(--gold);
+  color: var(--bg-deep);
+  font-family: var(--font-body);
+  font-weight: 700;
+  font-size: 0.85rem;
+  padding: 10px 24px;
+  border-radius: 4px;
+  text-decoration: none;
+  letter-spacing: 0.03em;
+  transition: background 0.2s, transform 0.15s;
+}
+.btn:hover { background: #d9a832; transform: translateY(-1px); }
+.btn:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+
+.btn-outline {
+  display: inline-block;
+  color: var(--gold);
+  border: 1.5px solid var(--gold);
+  font-family: var(--font-body);
+  font-weight: 600;
+  font-size: 0.85rem;
+  padding: 9px 24px;
+  border-radius: 4px;
+  text-decoration: none;
+  letter-spacing: 0.03em;
+  transition: background 0.2s;
+}
+.btn-outline:hover { background: var(--gold-glow); }
+.btn-outline:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+
+/* ---- Hero ---- */
+.hero {
+  padding: 96px 0 72px;
+  position: relative;
+  background:
+    radial-gradient(ellipse 60% 50% at 20% 60%, rgba(201, 152, 42, 0.04) 0%, transparent 70%),
+    var(--bg-deep);
+}
+.hero::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100px;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, var(--gold), transparent);
+}
+.hero-title {
+  font-family: var(--font-display);
+  font-weight: 900;
+  font-size: clamp(3rem, 8vw, 5.8rem);
+  color: var(--white);
+  line-height: 1.0;
+  letter-spacing: -0.01em;
+  text-wrap: balance;
+  margin-bottom: 20px;
+}
+.hero-subtitle {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: clamp(1.15rem, 2.5vw, 1.5rem);
+  color: var(--gold);
+  letter-spacing: 0.04em;
+  margin-bottom: 28px;
+}
+.hero-text {
+  max-width: 620px;
+  font-size: 1.05rem;
+  font-weight: 300;
+  line-height: 1.75;
+  color: var(--text);
+  margin-bottom: 36px;
+}
+.hero-cta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  align-items: center;
+}
+
+/* ---- Metrics ---- */
+.metrics {
+  background: var(--bg-section);
+  padding: 52px 0;
+  border-top: 1px solid var(--gold-line);
+  border-bottom: 1px solid var(--gold-line);
+}
+.metrics-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 20px;
+  text-align: center;
+}
+.metric-value {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(1.6rem, 3.5vw, 2.5rem);
+  color: var(--gold);
+  line-height: 1.1;
+  margin-bottom: 6px;
+}
+.metric-label {
+  font-size: 0.78rem;
+  font-weight: 500;
+  color: var(--silver);
+  line-height: 1.35;
+}
+
+/* ---- Section shared ---- */
+.section-label {
+  font-weight: 700;
+  font-size: 0.72rem;
+  letter-spacing: 0.18em;
+  color: var(--gold);
+  margin-bottom: 14px;
+}
+.section-title {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(1.7rem, 3.5vw, 2.4rem);
+  color: var(--white);
+  line-height: 1.15;
+  text-wrap: balance;
+  margin-bottom: 28px;
+}
+
+/* ---- About ---- */
+.about { padding: 80px 0; }
+.about-cols {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 36px;
+}
+@media (min-width: 768px) {
+  .about-cols { grid-template-columns: 1fr 1fr; }
+}
+.about-text p {
+  margin-bottom: 18px;
+  line-height: 1.75;
+  font-weight: 300;
+}
+.about-text p:last-child { margin-bottom: 0; }
+
+.callout {
+  background: var(--bg-card);
+  border-left: 3px solid var(--gold);
+  padding: 24px 28px;
+  border-radius: 0 6px 6px 0;
+  margin-bottom: 16px;
+}
+.callout p {
+  font-size: 1rem;
+  line-height: 1.7;
+  color: var(--text-bright);
+  font-style: italic;
+  font-weight: 300;
+}
+.callout.silver { border-left-color: var(--silver); }
+
+/* ---- Career ---- */
+.career {
+  background: var(--bg-section);
+  padding: 80px 0;
+}
+.career-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.career-card {
+  background: var(--bg-card);
+  border-radius: 8px;
+  padding: 28px 32px;
+  border: 1px solid var(--gold-line);
+  transition: border-color 0.25s;
+}
+.career-card:hover { border-color: rgba(201, 152, 42, 0.22); }
+.career-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 6px 16px;
+  margin-bottom: 8px;
+}
+.career-co {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.25rem;
+  color: var(--white);
+}
+.career-dates {
+  font-size: 0.82rem;
+  color: var(--silver);
+  font-weight: 500;
+}
+.career-role {
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--gold);
+  margin-bottom: 14px;
+}
+.career-ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+.career-ul li {
+  padding-left: 18px;
+  position: relative;
+  font-size: 0.9rem;
+  line-height: 1.6;
+  font-weight: 300;
+}
+.career-ul li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 9px;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--gold);
+}
+
+/* ---- Expertise ---- */
+.expertise { padding: 80px 0; }
+.exp-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 20px;
+}
+.exp-card {
+  background: var(--bg-card);
+  border-radius: 8px;
+  padding: 28px 24px;
+  border: 1px solid var(--gold-line);
+  transition: border-color 0.25s;
+}
+.exp-card:hover { border-color: rgba(201, 152, 42, 0.22); }
+.exp-icon {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--gold-glow);
+  border-radius: 8px;
+  margin-bottom: 18px;
+  color: var(--gold);
+}
+.exp-card h3 {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.1rem;
+  color: var(--white);
+  margin-bottom: 8px;
+}
+.exp-card p {
+  font-size: 0.88rem;
+  line-height: 1.65;
+  font-weight: 300;
+}
+
+/* ---- Education + Personal ---- */
+.edu {
+  background: var(--bg-section);
+  padding: 64px 0;
+  border-top: 1px solid var(--gold-line);
+}
+.edu-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 36px;
+}
+@media (min-width: 768px) {
+  .edu-grid { grid-template-columns: 1fr 1fr; }
+}
+.edu h3 {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.15rem;
+  color: var(--white);
+  margin-bottom: 14px;
+}
+.edu ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.edu li {
+  font-size: 0.9rem;
+  line-height: 1.55;
+  font-weight: 300;
+  padding-left: 18px;
+  position: relative;
+}
+.edu li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 9px;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--gold);
+}
+.edu li strong {
+  color: var(--text-bright);
+  font-weight: 500;
+}
+
+/* ---- Footer ---- */
+footer {
+  padding: 72px 0 40px;
+  border-top: 1px solid var(--gold-line);
+}
+.footer-top {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 36px;
+  margin-bottom: 48px;
+}
+@media (min-width: 768px) {
+  .footer-top { grid-template-columns: 2fr 1fr; }
+}
+.footer-cta .section-title { margin-bottom: 14px; }
+.footer-cta p {
+  margin-bottom: 24px;
+  max-width: 480px;
+  line-height: 1.75;
+  font-weight: 300;
+}
+.footer-links {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.footer-links a {
+  color: var(--text);
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 400;
+  transition: color 0.2s;
+}
+.footer-links a:hover { color: var(--gold); }
+.footer-links a:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+.footer-addr {
+  color: var(--text);
+  font-size: 0.85rem;
+  font-weight: 300;
+  line-height: 1.5;
+  margin-top: 4px;
+}
+.footer-bottom {
+  border-top: 1px solid rgba(123, 143, 163, 0.12);
+  padding-top: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 0.78rem;
+  color: var(--text);
+  font-weight: 300;
+}
+
+/* ---- Mobile ---- */
+@media (max-width: 640px) {
+  .nav-hide { display: none; }
+  .hero { padding: 64px 0 52px; }
+  .metrics { padding: 36px 0; }
+  .metrics-grid { grid-template-columns: repeat(2, 1fr); gap: 20px 12px; }
+  .metrics-grid .metric:last-child { grid-column: 1 / -1; }
+  .about, .career, .expertise { padding: 52px 0; }
+  .edu { padding: 48px 0; }
+  footer { padding: 52px 0 28px; }
+  .career-card { padding: 20px; }
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a href="#" class="nav-brand" aria-label="Rafael Blomstedt — Home">
+      <svg class="nav-logo" width="36" height="36" viewBox="0 0 36 36" aria-hidden="true">
+        <rect width="36" height="36" rx="4" fill="none" stroke="var(--gold)" stroke-width="1.5"/>
+        <text x="18" y="24" text-anchor="middle" font-family="'Playfair Display', Georgia, serif" font-weight="700" font-size="18" fill="var(--gold)">RB</text>
+      </svg>
+      <span class="nav-name">BLOMSTEDT</span>
+    </a>
+    <ul class="nav-links">
+      <li class="nav-hide"><a href="#about">About</a></li>
+      <li class="nav-hide"><a href="#career">Career</a></li>
+      <li class="nav-hide"><a href="#expertise">Expertise</a></li>
+      <li><a href="mailto:rafael.blomstedt@gmail.com" class="btn">Start a Conversation</a></li>
+    </ul>
+  </div>
+</nav>
+
+<section class="hero">
+  <div class="wrap">
+    <h1 class="hero-title">Rafael<br>Blomstedt</h1>
+    <p class="hero-subtitle">Senior Revenue Leader &amp; Sales Strategist</p>
+    <p class="hero-text">30+ years building revenue engines for HP, AT&amp;T, Tieto, and Hexaware. I lead cross-border teams, close the deals others walk away from, and turn complex stakeholder conversations into signed contracts.</p>
+    <div class="hero-cta">
+      <a href="mailto:rafael.blomstedt@gmail.com" class="btn">Start a Conversation</a>
+      <a href="https://linkedin.com/in/rafael-blomstedt" class="btn-outline" target="_blank" rel="noopener">LinkedIn Profile</a>
+    </div>
+  </div>
+</section>
+
+<section class="metrics" aria-label="Key achievements">
+  <div class="wrap">
+    <div class="metrics-grid">
+      <div class="metric">
+        <div class="metric-value">&euro;70M+</div>
+        <div class="metric-label">Total Contract Value</div>
+      </div>
+      <div class="metric">
+        <div class="metric-value">25&rarr;42%</div>
+        <div class="metric-label">Market Share Growth</div>
+      </div>
+      <div class="metric">
+        <div class="metric-value">2.7&rarr;4.7</div>
+        <div class="metric-label">Customer Satisfaction /5</div>
+      </div>
+      <div class="metric">
+        <div class="metric-value">~600</div>
+        <div class="metric-label">People Led</div>
+      </div>
+      <div class="metric">
+        <div class="metric-value">&euro;18M</div>
+        <div class="metric-label">Solo Contract Negotiation</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="wrap">
+    <div class="section-label">ABOUT</div>
+    <div class="section-title">Not a theoretical leader.<br>A hands-on dealmaker.</div>
+    <div class="about-cols">
+      <div class="about-text">
+        <p>I&rsquo;ve built 600 computers from individual components. I&rsquo;ve sat across the table from BCG and McKinsey consultants&nbsp;&mdash; and then they asked me for help building their business cases. I negotiated an &euro;18M contract solo, where lawyers were needed only for liabilities and&nbsp;IPR.</p>
+        <p>What I bring is rare: deep technical knowledge from hardware to enterprise, combined with the strategic acumen to lead a 600-person Nordic delivery organisation and close multi-million euro outsourcing&nbsp;deals.</p>
+        <p>Fluent in Finnish, Swedish, and English, with an ability to communicate complex ideas with clarity and conviction. I lead sales across the Nordics and bridge cultures from Helsinki boardrooms to global delivery operations.</p>
+      </div>
+      <div>
+        <div class="callout">
+          <p>BCG did 3&nbsp;months of work for me, McKinsey did 1&nbsp;month&nbsp;&mdash; and both then asked me for help building their business cases.</p>
+        </div>
+        <div class="callout silver">
+          <p>AT&amp;T High Potential: 1 of 8 selected across Europe from 6,000. Tieto Accelerator: 1 of 16 from 13,000.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="career" id="career">
+  <div class="wrap">
+    <div class="section-label">CAREER</div>
+    <div class="section-title">30+ Years of Proven Results</div>
+    <div class="career-list">
+
+      <div class="career-card">
+        <div class="career-head">
+          <div class="career-co">Hexaware Technologies</div>
+          <div class="career-dates">May 2019 &ndash; May 2022</div>
+        </div>
+        <div class="career-role">Head of Nordics / Associate Vice President</div>
+        <ul class="career-ul">
+          <li>Led ~600-person delivery organisation across the Nordic region</li>
+          <li>Turned customer satisfaction from 2.7 to 4.7 out of 5</li>
+          <li>Sat on the European leadership team</li>
+          <li>Sold large IT outsourcing deals delivered with Indian resources</li>
+        </ul>
+      </div>
+
+      <div class="career-card">
+        <div class="career-head">
+          <div class="career-co">Tieto Corporation</div>
+          <div class="career-dates">Sep 2014 &ndash; May 2019</div>
+        </div>
+        <div class="career-role">Sales Director, Large Deal Team</div>
+        <ul class="career-ul">
+          <li>Sold large-scale outsourcing deals delivered with international resources</li>
+          <li>Selected for the Tieto Accelerator at Stockholm School of Economics&nbsp;&mdash; 1 of 16 from 13,000</li>
+        </ul>
+      </div>
+
+      <div class="career-card">
+        <div class="career-head">
+          <div class="career-co">AT&amp;T</div>
+          <div class="career-dates">Oct 2007 &ndash; Jul 2014</div>
+        </div>
+        <div class="career-role">Country Manager, Finland &amp; Global Account Director, Nokia/NSN (dual role)</div>
+        <ul class="career-ul">
+          <li>Held both roles simultaneously&nbsp;&mdash; running the Finnish operation while managing one of AT&amp;T&rsquo;s largest global accounts</li>
+          <li>BCG did 3 months of strategic consulting work during this period</li>
+          <li>Named AT&amp;T High Potential&nbsp;&mdash; 1 of 8 in Europe from 6,000</li>
+          <li>Negotiated &euro;18M contract solo; lawyers needed only for liabilities and IPR</li>
+        </ul>
+      </div>
+
+      <div class="career-card">
+        <div class="career-head">
+          <div class="career-co">Hewlett-Packard</div>
+          <div class="career-dates">Jun 1999 &ndash; Oct 2007</div>
+        </div>
+        <div class="career-role">Global Account Manager, Nokia</div>
+        <ul class="career-ul">
+          <li>Grew Nokia server market share from 25% to 42%</li>
+          <li>Increased margin from 5% to 22%</li>
+          <li>Built deep expertise in enterprise hardware and global account management</li>
+        </ul>
+      </div>
+
+      <div class="career-card">
+        <div class="career-head">
+          <div class="career-co">Blomstedt Consultancy Oy</div>
+          <div class="career-dates">Dec 2025 &ndash; Present</div>
+        </div>
+        <div class="career-role">Founder &amp; Senior Advisor</div>
+        <ul class="career-ul">
+          <li>Advising struggling startups on sales strategy, pipeline building, and go-to-market execution</li>
+          <li>Two AI SaaS clients (Apr&ndash;Oct 2026)</li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="expertise" id="expertise">
+  <div class="wrap">
+    <div class="section-label">EXPERTISE</div>
+    <div class="section-title">What I Bring to the Table</div>
+    <div class="exp-grid">
+      <div class="exp-card">
+        <div class="exp-icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+        </div>
+        <h3>Sales Organisation Building</h3>
+        <p>From hiring to pipeline&nbsp;&mdash; I build and lead high-performance sales teams that deliver predictable revenue across complex enterprise markets.</p>
+      </div>
+      <div class="exp-card">
+        <div class="exp-icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+        </div>
+        <h3>Large Deal Negotiation</h3>
+        <p>Multi-million euro outsourcing contracts, sole negotiations, offshore delivery&nbsp;&mdash; from first meeting to signature and beyond.</p>
+      </div>
+      <div class="exp-card">
+        <div class="exp-icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+        </div>
+        <h3>Cross-Border Communication</h3>
+        <p>Fluent in Finnish, Swedish, and English. Exceptional communicator who builds trust across cultures, aligns stakeholders, and leads teams from Helsinki to Mumbai.</p>
+      </div>
+      <div class="exp-card">
+        <div class="exp-icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+        </div>
+        <h3>Revenue Transformation</h3>
+        <p>Turn underperforming sales into profit centres. I know how Indian IT delivery works and how to sell offshore services to Nordic enterprises.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="edu">
+  <div class="wrap">
+    <div class="edu-grid">
+      <div>
+        <h3>Education</h3>
+        <ul>
+          <li><strong>MBA</strong> &mdash; Helsinki School of Economics, 2004&ndash;2006</li>
+          <li><strong>Tieto Accelerator Program</strong> &mdash; Stockholm School of Economics, 2015</li>
+          <li><strong>Applied AI</strong> &mdash; Self-directed study, 2024&ndash;2025</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Beyond the Boardroom</h3>
+        <ul>
+          <li><strong>Billiards</strong> &mdash; 4&times; Finnish Champion, European Junior Medalist</li>
+          <li><strong>Chess</strong> &mdash; Competitive player; strategic thinking is second nature</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer id="contact">
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="footer-cta">
+        <div class="section-title">Let&rsquo;s Talk</div>
+        <p>Whether you need a Sales Director, CRO, or senior commercial leader&nbsp;&mdash; or interim expertise for your sales organisation&nbsp;&mdash; I&rsquo;d welcome the conversation.</p>
+        <a href="mailto:rafael.blomstedt@gmail.com" class="btn">Start a Conversation</a>
+      </div>
+      <div>
+        <div class="footer-links">
+          <a href="tel:+358400433406">+358 400 433 406</a>
+          <a href="mailto:rafael.blomstedt@gmail.com">rafael.blomstedt@gmail.com</a>
+          <a href="https://linkedin.com/in/rafael-blomstedt" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="https://www.blomstedt.net" target="_blank" rel="noopener">www.blomstedt.net</a>
+        </div>
+        <div class="footer-addr">Tehtaankatu 8 B 34<br>00140 Helsinki, Finland</div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 Blomstedt Consultancy Oy</span>
+      <span>Helsinki, Finland</span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
