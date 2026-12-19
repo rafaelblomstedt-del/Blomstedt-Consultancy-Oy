@@ -122,7 +122,7 @@ add_text(slide, Inches(0.8), Inches(0.25), Inches(11), Inches(0.7),
 metrics = [
     ("€70M+", "Total contract\nvalue won"),
     ("25→42%", "Nokia server share\ngrowth at HP"),
-    ("2.8→4.7", "CSAT turnaround\n(out of 5)"),
+    ("2.7→4.7", "CSAT turnaround\n(out of 5)"),
     ("~600", "People in service\ndelivery"),
     ("€18M", "Contract negotiated\nsolo"),
 ]
@@ -162,9 +162,9 @@ add_text(slide, Inches(0.8), Inches(0.25), Inches(11), Inches(0.7),
 roles = [
     ("Blomstedt Consultancy Oy", "Founder & Interim/Fractional Sales Director", "Dec 2025 – present", "Built enterprise sales motions for 2 AI-based B2B SaaS start-ups"),
     ("InterCloud", "Head of Nordics", "Feb 2023 – Feb 2024", "Established Nordic business from scratch; first employee in region"),
-    ("Hexaware Technologies", "Head of Nordics, Assoc. VP", "May 2019 – May 2022", "CSAT 2.8→4.7, ~600-person delivery, European Leadership Team"),
+    ("Hexaware Technologies", "Head of Nordics, Assoc. VP", "May 2019 – May 2022", "CSAT 2.7→4.7, ~600-person delivery, European Leadership Team"),
     ("Tieto Corporation", "Sales Director, Large Deal Team", "Sep 2014 – May 2019", "€60M+ TCV, turned around 'unwinnable' deals, Accelerator 1/16"),
-    ("AT&T", "Country Manager → Global Acct Dir", "Oct 2007 – Jul 2014", "€18M solo negotiation, $100M+ bids, High Potential 1/8 in Europe"),
+    ("AT&T", "Country Manager & Global Acct Dir (dual role)", "Oct 2007 – Jul 2014", "€18M solo negotiation, $100M+ bids, High Potential 1/8 in Europe"),
     ("Hewlett-Packard", "Global Account Manager, Nokia", "Jun 1999 – Oct 2007", "Nokia server share 25%→42%, margin 5%→22%, pricing ownership"),
 ]
 
@@ -273,5 +273,6 @@ add_text(slide, Inches(1), Inches(6.5), Inches(11), Inches(0.4),
          'Tehtaankatu 8 B 34, 00140 Helsinki, Finland',
          font_size=14, color=SLATE, alignment=PP_ALIGN.CENTER)
 
-prs.save('/home/user/Rafael_Blomstedt_CV_2026.pptx')
+import os
+prs.save(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'Rafael_Blomstedt_CV_2026.pptx'))
 print("PowerPoint saved successfully")
