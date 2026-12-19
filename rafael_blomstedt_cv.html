@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rafael Blomstedt — CV</title>
+<meta name="claude:search" content="Executive CV for Rafael Blomstedt, senior revenue leader and Sales Director with 30+ years in enterprise B2B sales across the Nordics. Print-ready resume with career history, key metrics and achievements. Dark navy and gold design.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Source+Sans+3:ital,wght@0,300;0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+/* --- Design tokens ---
+   Palette: deep navy + warm gold, executive authority
+   Type: Cormorant Garamond display, Source Sans 3 body
+   Layout: single-column, metric callouts, print-first
+*/
+:root {
+  --ink: #1d2433;
+  --navy: #0d2137;
+  --slate: #4a6274;
+  --gold: #8c6d1f;
+  --gold-light: #c9a84c;
+  --rule: #c8c0b4;
+  --cream: #f5f2ec;
+  --white: #ffffff;
+  --font-display: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --font-body: 'Source Sans 3', 'Source Sans Pro', 'Segoe UI', Helvetica, sans-serif;
+  color-scheme: light;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { font-size: 15px; }
+
+body {
+  font-family: var(--font-body);
+  color: var(--ink);
+  background: var(--white);
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page {
+  max-width: 820px;
+  margin: 0 auto;
+  padding: 48px 56px;
+}
+
+/* ---- Header ---- */
+.header { margin-bottom: 32px; }
+
+.name {
+  font-family: var(--font-display);
+  font-size: 3rem;
+  font-weight: 700;
+  color: var(--navy);
+  letter-spacing: 0.04em;
+  line-height: 1.1;
+  margin-bottom: 10px;
+}
+
+.contact-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 20px;
+  font-size: 0.93rem;
+  color: var(--slate);
+  padding-bottom: 10px;
+  border-bottom: 2px solid var(--navy);
+}
+
+.contact-bar a {
+  color: var(--slate);
+  text-decoration: none;
+}
+.contact-bar a:hover { color: var(--gold); text-decoration: underline; }
+
+.languages {
+  font-size: 0.93rem;
+  color: var(--slate);
+  margin-top: 6px;
+}
+
+/* ---- Profile ---- */
+.profile {
+  margin: 28px 0 32px;
+  padding: 20px 24px;
+  background: var(--cream);
+  border-left: 4px solid var(--gold);
+}
+
+.profile p {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  margin-bottom: 10px;
+}
+.profile p:last-child { margin-bottom: 0; }
+
+/* ---- Metrics strip ---- */
+.metrics {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 16px;
+  margin-bottom: 36px;
+}
+
+.metric {
+  text-align: center;
+  padding: 14px 8px;
+  border: 1px solid var(--rule);
+  border-top: 3px solid var(--gold);
+}
+
+.metric-value {
+  font-family: var(--font-display);
+  font-size: 1.7rem;
+  font-weight: 700;
+  color: var(--navy);
+  line-height: 1.2;
+}
+
+.metric-label {
+  font-size: 0.85rem;
+  color: var(--slate);
+  margin-top: 2px;
+  line-height: 1.3;
+}
+
+/* ---- Sections ---- */
+.section { margin-bottom: 28px; }
+
+.section-title {
+  font-family: var(--font-display);
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: var(--navy);
+  letter-spacing: 0.03em;
+  padding-bottom: 6px;
+  border-bottom: 1.5px solid var(--navy);
+  margin-bottom: 16px;
+}
+
+/* ---- Skills ---- */
+.skills-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 10px;
+}
+
+.skill-group h3 {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--navy);
+  margin-bottom: 2px;
+}
+
+.skill-group p {
+  font-size: 0.95rem;
+  color: var(--ink);
+  line-height: 1.5;
+}
+
+/* ---- Experience ---- */
+.role {
+  margin-bottom: 20px;
+  page-break-inside: avoid;
+}
+
+.role-company {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--navy);
+}
+
+.role-company .location {
+  font-weight: 400;
+  color: var(--slate);
+}
+
+.role-title {
+  font-size: 0.97rem;
+  font-style: italic;
+  color: var(--ink);
+  margin: 1px 0;
+}
+
+.role-date {
+  font-size: 0.88rem;
+  color: var(--gold);
+  font-weight: 600;
+}
+
+.role-desc {
+  font-size: 0.9rem;
+  margin-top: 4px;
+  line-height: 1.55;
+}
+
+.role-desc ul {
+  list-style: none;
+  padding: 0;
+}
+
+.role-desc li {
+  padding-left: 16px;
+  position: relative;
+  margin-bottom: 3px;
+}
+
+.role-desc li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 9px;
+  width: 6px;
+  height: 1.5px;
+  background: var(--gold);
+}
+
+.subrole {
+  margin: 12px 0 12px 20px;
+  padding-left: 16px;
+  border-left: 2px solid var(--rule);
+}
+
+.subrole .role-title { font-size: 0.88rem; }
+.subrole .role-desc { font-size: 0.87rem; }
+
+.note {
+  font-size: 0.88rem;
+  color: var(--slate);
+  font-style: italic;
+  margin: 4px 0 12px 20px;
+}
+
+/* ---- Education ---- */
+.edu-item {
+  margin-bottom: 8px;
+  page-break-inside: avoid;
+}
+
+.edu-item strong {
+  font-size: 0.92rem;
+  color: var(--ink);
+}
+
+.edu-item .edu-where {
+  font-size: 0.93rem;
+  color: var(--slate);
+}
+
+.edu-item .edu-note {
+  font-size: 0.9rem;
+  color: var(--slate);
+  font-style: italic;
+  margin-left: 8px;
+}
+
+/* ---- Simple lists ---- */
+.simple-list {
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+.simple-list li {
+  margin-bottom: 4px;
+  list-style: none;
+  padding-left: 16px;
+  position: relative;
+}
+
+.simple-list li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 10px;
+  width: 6px;
+  height: 1.5px;
+  background: var(--gold);
+}
+
+.inline-list {
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+/* ---- Footer ---- */
+.footer {
+  margin-top: 32px;
+  padding-top: 12px;
+  border-top: 1px solid var(--rule);
+  font-size: 0.88rem;
+  color: var(--slate);
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+/* ---- Print ---- */
+@media print {
+  html { font-size: 12px; }
+  body { background: white; }
+  .page { max-width: none; padding: 0; margin: 0; }
+  .profile { background: #f5f2ec !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .metric { border-top-color: var(--gold) !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .section { page-break-inside: avoid; }
+  .role { page-break-inside: avoid; }
+  a { color: inherit !important; text-decoration: none !important; }
+  .no-print { display: none !important; }
+  @page { size: A4; margin: 18mm 16mm; }
+}
+
+@media print and (color) {
+  .metric-value, .section-title, .name, .role-company { color: var(--navy) !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .role-date { color: var(--gold) !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+}
+
+/* ---- Responsive ---- */
+@media (max-width: 600px) {
+  .page { padding: 24px 20px; }
+  .name { font-size: 2.2rem; }
+  .metrics { grid-template-columns: repeat(2, 1fr); }
+  .contact-bar { gap: 4px 12px; }
+}
+</style>
+</head>
+<body>
+<div class="page">
+
+  <!-- Header -->
+  <header class="header">
+    <h1 class="name">Rafael Blomstedt</h1>
+    <div class="contact-bar">
+      <span>Tehtaankatu 8 B 34, 00140 Helsinki, Finland</span>
+      <span>+358 400 433 406</span>
+      <span><a href="mailto:rafael.blomstedt@gmail.com">rafael.blomstedt@gmail.com</a></span>
+      <span><a href="https://linkedin.com/in/rafael-blomstedt" target="_blank">linkedin.com/in/rafael-blomstedt</a></span>
+      <span><a href="https://www.blomstedt.net" target="_blank">www.blomstedt.net</a></span>
+    </div>
+    <div class="languages">Finnish national&ensp;·&ensp;Finnish, Swedish, English (native)&ensp;·&ensp;German (basic)</div>
+  </header>
+
+  <!-- Profile -->
+  <section class="profile">
+    <p>Senior revenue leader with 30+ years in enterprise B2B sales across the Nordics. Combines engineer-level technical depth — built 600 computers from individual components and held global responsibility for HP's server sales to Nokia — with an MBA from Helsinki School of Economics and three decades closing complex, high-value deals.</p>
+    <p>Repeatedly handed the situations others had given up on. Outsourcing bids leadership had already written off as lost were turned around and signed, contributing to <strong>€70M+ TCV</strong> in complex Nordic deals, with <strong>€100M+ bids owned end to end</strong>. Negotiated an €18M outsourcing contract single-handedly through all commercial terms, requiring legal counsel only for liability and IPR clauses. Customer satisfaction at Hexaware lifted from <strong>2.8 to 4.7 out of 5</strong>; at HP, moving Nokia's global server business to a direct model lifted share from <strong>25% to 42%</strong> and margin from <strong>5% to 22%</strong>.</p>
+    <p>Hands-on leader who does the work himself and brings in specialists when needed. When Boston Consulting Group (three-month engagement) and McKinsey & Company (one-month engagement) were brought in on strategic projects, both consulting firms ultimately sought his guidance to build their business cases.</p>
+    <p>Builds the revenue engine — ICP definition, value proposition, sales process and playbook, pipeline discipline, first sales hires — and hands over a repeatable motion rather than a personal rolodex. Engages at founder, board and C-level where seniority changes the outcome. Former European Leadership Team member at Hexaware.</p>
+  </section>
+
+  <!-- Key Metrics -->
+  <div class="metrics">
+    <div class="metric">
+      <div class="metric-value">€70M+</div>
+      <div class="metric-label">Total contract value won</div>
+    </div>
+    <div class="metric">
+      <div class="metric-value">25→42%</div>
+      <div class="metric-label">Nokia server share at HP</div>
+    </div>
+    <div class="metric">
+      <div class="metric-value">2.8→4.7</div>
+      <div class="metric-label">CSAT turnaround (of 5)</div>
+    </div>
+    <div class="metric">
+      <div class="metric-value">~600</div>
+      <div class="metric-label">People in service delivery</div>
+    </div>
+    <div class="metric">
+      <div class="metric-value">€18M</div>
+      <div class="metric-label">Contract negotiated solo</div>
+    </div>
+  </div>
+
+  <!-- Key Skills -->
+  <section class="section">
+    <h2 class="section-title">Key Skills</h2>
+    <div class="skills-grid">
+      <div class="skill-group">
+        <h3>Strategic Sales & Business Leadership</h3>
+        <p>Interim & fractional revenue leadership · B2B SaaS go-to-market · Sales organisation design · Go-to-market strategy for start-ups and scale-ups · Sales process, playbook & pipeline design · Nordic & European sales leadership · High-value B2B solution selling · Turnaround of underperforming sales functions · Revenue growth & market expansion · Team leadership, coaching & development · P&L awareness</p>
+      </div>
+      <div class="skill-group">
+        <h3>Technology & Process</h3>
+        <p>Deep hardware-to-enterprise technical knowledge · Applied AI across the sales lifecycle · Complex global outsourcing deals · Industrial IoT & advanced analytics (manufacturing) · Business process management · IT infrastructure & cloud services</p>
+      </div>
+      <div class="skill-group">
+        <h3>Negotiation & Relationships</h3>
+        <p>Complex multi-stakeholder contract negotiation · Strategic account management · Account growth & profitability · Pricing & margin management · Customer satisfaction & retention turnaround · C-level, founder & board engagement · Pilot-to-production conversion · Large Nordic contact network</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience -->
+  <section class="section">
+    <h2 class="section-title">Experience</h2>
+
+    <div class="role">
+      <div class="role-company">Blomstedt Consultancy Oy <span class="location">· Helsinki</span></div>
+      <div class="role-title">Founder & Interim / Fractional Sales Director</div>
+      <div class="role-date">Dec 2025 – present</div>
+      <div class="role-desc">
+        <p>Independent advisory practice providing interim and fractional revenue leadership to technology start-ups and scale-ups in the Nordics. Engages at founder and board level: defines ICP and value proposition, designs the sales process and playbook, builds and qualifies the pipeline, and personally leads the first enterprise deals to prove the model before handing it over.</p>
+      </div>
+      <div class="subrole">
+        <div class="role-title">Client 1 — AI-based B2B SaaS start-up, Nordics</div>
+        <div class="role-date">Apr 2026 – Oct 2026</div>
+        <div class="role-desc"><p>Built the enterprise sales motion from the ground up and ran it as interim sales director. Brought multiple customer pilots live and established a steady flow of new opportunities, with focus on converting pilots into production contracts and first reference customers.</p></div>
+      </div>
+      <div class="subrole">
+        <div class="role-title">Client 2 — AI-based B2B SaaS start-up, Nordics</div>
+        <div class="role-date">Apr 2026 – Oct 2026</div>
+        <div class="role-desc"><p>Led enterprise sales in a long-cycle, multi-stakeholder market. Developed three strategic opportunities of transformational scale. Applied large-deal methodology proven on €100M+ bids: stakeholder mapping, business case development, competitive positioning and C-level engagement.</p></div>
+      </div>
+    </div>
+
+    <div class="role">
+      <div class="role-company" style="color:var(--slate);font-weight:400;font-style:italic">Career break · Helsinki</div>
+      <div class="role-date">Feb 2024 – Nov 2025</div>
+      <div class="role-desc"><p>Family caregiving responsibilities, alongside intensive self-directed study in applied artificial intelligence and its practical application in sales, marketing and small-business operations.</p></div>
+    </div>
+
+    <div class="role">
+      <div class="role-company">InterCloud <span class="location">· Helsinki</span></div>
+      <div class="role-title">Head of Nordics</div>
+      <div class="role-date">Feb 2023 – Feb 2024</div>
+      <div class="role-desc"><p>Established the Nordic business from the ground up for a scale-up cloud connectivity provider. First employee in the region; owned market entry strategy and initial penetration.</p></div>
+    </div>
+
+    <div class="role">
+      <div class="role-company">Hexaware Technologies <span class="location">· Helsinki / Stockholm</span></div>
+      <div class="role-title">Head of Nordics, Associate Vice President</div>
+      <div class="role-date">May 2019 – May 2022</div>
+      <div class="role-desc">
+        <ul>
+          <li>Member of the European Leadership Team</li>
+          <li>Inherited a Nordic operation with weak client standing and turned it around: customer satisfaction from 2.8 to 4.7 out of 5, with significant funnel expansion and revenue growth at healthy margin</li>
+          <li>Hired, led and coached the Nordic sales team</li>
+          <li>Oversaw service delivery involving ~600 people for Nordic clients</li>
+          <li>Applied BPM principles to client productivity and efficiency initiatives</li>
+        </ul>
+      </div>
+      <div class="note">Non-compete period: May 2022 – Oct 2022</div>
+    </div>
+
+    <div class="role">
+      <div class="role-company">Tieto Corporation (TietoEvry) <span class="location">· Helsinki</span></div>
+      <div class="role-title">Sales Director, Large Deal Team</div>
+      <div class="role-date">Sep 2014 – May 2019</div>
+      <div class="role-desc">
+        <ul>
+          <li>Led the most complex outsourcing pursuits in the portfolio — repeatedly assigned deals leadership had already assessed as unwinnable, and turned them around</li>
+          <li>Signed agreements worth over €60M TCV</li>
+          <li>Drove Industrial Internet and advanced analytics sales into the manufacturing sector</li>
+          <li>Selected for the Tieto Accelerator Program — 1 of 16 chosen globally from 13,000 employees</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="role">
+      <div class="role-company">AT&T <span class="location">· Helsinki</span></div>
+      <div class="role-title">Country Manager, Finland</div>
+      <div class="role-date">Nov 2011 – Jul 2014</div>
+      <div class="role-desc">
+        <ul>
+          <li>Full responsibility for sales to all Finnish customers, leading the local sales team</li>
+          <li>Managed a global outsourcing bid valued at over $40M with a team of 30+</li>
+          <li>Negotiated an €18M outsourcing contract single-handedly through all commercial terms; external counsel needed only for liability and IPR clauses</li>
+          <li>Selected for AT&T's High Potential group — 1 of 8 in Europe from 6,000 employees</li>
+          <li>Nokia team selected for strategic engagement with Boston Consulting Group, 1 of 2 teams chosen globally</li>
+          <li>Engaged McKinsey & Company for a one-month strategic project; both McKinsey and BCG subsequently sought his guidance on business case development</li>
+        </ul>
+      </div>
+      <div class="subrole">
+        <div class="role-title">Sales Manager, Finland</div>
+        <div class="role-date">Sep 2009 – Nov 2011</div>
+        <div class="role-desc"><p>Led a global outsourcing bid worth over $100M with a team of 40+.</p></div>
+      </div>
+      <div class="subrole">
+        <div class="role-title">Global Account Director, Nokia and NSN</div>
+        <div class="role-date">Oct 2007 – Sep 2009</div>
+        <div class="role-desc">
+          <ul>
+            <li>Global responsibility for all AT&T sales to Nokia and NSN</li>
+            <li>Led a $100M+ global outsourcing bid with a 30+ person team</li>
+            <li>Directed AT&T's engagement with Boston Consulting Group through a three-month discovery process for Nokia, identifying €100M+ mutual growth opportunities</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="role">
+      <div class="role-company">Hewlett-Packard <span class="location">· Espoo</span></div>
+      <div class="role-title">Global Account Manager, Nokia</div>
+      <div class="role-date">Nov 2004 – Oct 2007</div>
+      <div class="role-desc">
+        <ul>
+          <li>Global responsibility for HP's server sales to Nokia</li>
+          <li>Changed the global operating model to direct sales and removed resellers: share of Nokia's server purchases grew from 25% to 42% and margin from 5% to 22%</li>
+        </ul>
+      </div>
+      <div class="subrole">
+        <div class="role-title">Account Manager, Nokia</div>
+        <div class="role-date">Aug 2003 – Nov 2004</div>
+        <div class="role-desc"><p>Responsible for HP's server sales to Nokia.</p></div>
+      </div>
+      <div class="subrole">
+        <div class="role-title">Account Manager, Major Accounts (Compaq/HP)</div>
+        <div class="role-date">Jun 1999 – Aug 2003</div>
+        <div class="role-desc"><p>Managed several major accounts. Owned pricing across the entire major-account customer base: created and implemented the pricing structure, which improved margin, reduced inventory and grew market share.</p></div>
+      </div>
+    </div>
+
+    <div class="role">
+      <div class="role-company" style="color:var(--slate);font-weight:400;font-style:italic">Earlier roles: PC-SuperStore, Oy CAIPro Ltd</div>
+      <div class="role-date">1995 – 1999</div>
+    </div>
+  </section>
+
+  <!-- Education -->
+  <section class="section">
+    <h2 class="section-title">Education & Development</h2>
+    <div class="edu-item">
+      <strong>Applied Artificial Intelligence</strong> — self-directed professional study
+      <span class="edu-where">| 2024 – 2025</span>
+    </div>
+    <div class="edu-item">
+      <strong>Tieto Accelerator Program</strong>
+      <span class="edu-where">| Stockholm School of Economics | Sep 2015</span>
+    </div>
+    <div class="edu-item">
+      <strong>Master of Business Administration (MBA)</strong>
+      <span class="edu-where">| Helsinki School of Economics | Jan 2004 – Mar 2006</span>
+      <br><span class="edu-note">Thesis: Account Management in an Outsourced Environment</span>
+    </div>
+    <div class="edu-item">
+      <strong>Degree in Economics</strong>
+      <span class="edu-where">| MJK Institute, Helsinki | Sep 1998 – Mar 2002</span>
+    </div>
+    <div class="edu-item">
+      <strong>Associate's Degree in Economics</strong>
+      <span class="edu-where">| Finnish Business College, Helsinki | Aug 1996 – May 1997</span>
+    </div>
+    <div class="edu-item">
+      <strong>Military service (Seaman)</strong>
+      <span class="edu-where">| Finnish Navy, Upinniemi | Oct 1994 – Aug 1995</span>
+    </div>
+    <div class="edu-item">
+      <strong>Senior Secondary School</strong>
+      <span class="edu-where">| Etu-Töölön lukio, Helsinki | Aug 1991 – May 1994</span>
+    </div>
+  </section>
+
+  <!-- Mentoring -->
+  <section class="section">
+    <h2 class="section-title">Mentoring & Community</h2>
+    <ul class="simple-list">
+      <li>Advisor to technology start-ups, Nordics — ongoing</li>
+      <li>Mentor, Aalto University, Helsinki — 2017 – 2018</li>
+      <li>Billiards coach & tournament commentator, Groove Town, Helsinki — ongoing</li>
+    </ul>
+  </section>
+
+  <!-- Memberships -->
+  <section class="section">
+    <h2 class="section-title">Memberships</h2>
+    <p class="inline-list">Helsinki Bourse Club (invitation only)&ensp;·&ensp;Handelsgillet&ensp;·&ensp;<span style="color:var(--slate)">Past:</span> American Chamber of Commerce (2007 – 2014), ROI Finland for Country Managers (2010 – 2014)</p>
+  </section>
+
+  <!-- Interests -->
+  <section class="section">
+    <h2 class="section-title">Interests</h2>
+    <p class="inline-list">Billiards (four-time Finnish champion, European junior medalist)&ensp;·&ensp;Chess (competitive)&ensp;·&ensp;Badminton, squash, tennis&ensp;·&ensp;Floorball&ensp;·&ensp;Fitness & running&ensp;·&ensp;Golf&ensp;·&ensp;Boating</p>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <span>Rafael Blomstedt — December 2026</span>
+    <span><a href="https://www.blomstedt.net" target="_blank">www.blomstedt.net</a></span>
+  </footer>
+
+</div>
+</body>
+</html>
