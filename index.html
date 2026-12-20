@@ -288,11 +288,22 @@ nav .wrap {
 .about-text p:last-child { margin-bottom: 0; }
 .quote-block {
   position: relative;
-  padding: 32px;
-  background: linear-gradient(135deg, rgba(200, 135, 58, 0.08) 0%, rgba(200, 135, 58, 0.02) 100%);
-  border-left: 3px solid var(--copper);
-  border-radius: 0 12px 12px 0;
+  padding: 36px 32px 32px 56px;
+  background: linear-gradient(135deg, rgba(200, 135, 58, 0.06) 0%, rgba(200, 135, 58, 0.02) 100%);
+  border: 1px solid rgba(200, 135, 58, 0.1);
+  border-radius: 12px;
   margin-bottom: 20px;
+}
+.quote-block::before {
+  content: '\201C';
+  position: absolute;
+  top: 16px;
+  left: 22px;
+  font-family: var(--font-serif);
+  font-size: 3rem;
+  line-height: 1;
+  color: var(--copper);
+  opacity: 0.5;
 }
 .quote-block p {
   font-family: var(--font-serif);
